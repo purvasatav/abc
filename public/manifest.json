@@ -1,0 +1,20 @@
+{
+  "name": "Friendly Chat",
+  "short_name": "Friendly Chat",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "theme_color": "#303F9F",
+  "background_color": "#303F9F",
+  "icons": [
+    {
+      "src": "images/manifest/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/manifest/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
